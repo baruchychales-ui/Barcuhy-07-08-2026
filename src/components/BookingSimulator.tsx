@@ -461,7 +461,7 @@ export default function BookingSimulator({
 
   return (
     <div
-      className="bg-[#0c0c0c] border border-amber-950/15 rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl relative overflow-hidden"
+      className="bg-[#0c0c0c] border border-amber-950/15 rounded-3xl p-3.5 sm:p-8 lg:p-10 shadow-2xl relative overflow-hidden"
       id="booking-simulator-container"
     >
       {/* Decorative ambient background element */}
@@ -522,7 +522,7 @@ export default function BookingSimulator({
 
         {/* INTERACTIVE CALENDAR CONTAINER */}
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white/[0.02] border border-white/5 rounded-3xl p-6 sm:p-8">
+          <div className="bg-white/[0.02] border border-white/5 rounded-2xl sm:rounded-3xl p-2.5 sm:p-6 lg:p-8">
             {/* Header */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/5 pb-6 mb-6">
               <div className="flex items-center gap-3">
@@ -637,7 +637,7 @@ export default function BookingSimulator({
                 </div>
 
                 {/* Calendar days grid */}
-                <div className="grid grid-cols-7 gap-1.5 sm:gap-2">
+                <div className="grid grid-cols-7 gap-1 sm:gap-2">
                   {calendarDays.map((dayStr, index) => {
                     if (!dayStr) {
                       return <div key={`empty-${index}`} />;
@@ -672,7 +672,7 @@ export default function BookingSimulator({
                       <div
                         key={dayStr}
                         onClick={() => handleDayClick(dayStr)}
-                        className={`h-16 sm:h-20 rounded-2xl flex flex-col items-between justify-between p-2 transition-all relative border shadow-sm ${cellStyle}`}
+                        className={`min-h-[4.8rem] sm:min-h-[5.5rem] h-auto rounded-xl sm:rounded-2xl flex flex-col justify-between p-1.5 sm:p-2.5 transition-all relative border shadow-sm ${cellStyle}`}
                         title={
                           isPast
                             ? "Data passada"
@@ -688,9 +688,9 @@ export default function BookingSimulator({
                         }
                       >
                         {/* Day number & Quick lock icon */}
-                        <div className="w-full flex justify-between items-center">
+                        <div className="w-full flex justify-between items-center leading-none">
                           <span
-                            className={`font-bold text-xs sm:text-sm ${
+                            className={`font-bold text-[11px] sm:text-sm ${
                               isBlocked
                                 ? "text-red-400"
                                 : isSelected
@@ -702,8 +702,8 @@ export default function BookingSimulator({
                           </span>
 
                           {isSelected && (
-                            <span className="w-4 h-4 rounded-full bg-[#e27826] text-white flex items-center justify-center text-[10px] shadow-sm">
-                              <Check size={10} strokeWidth={3} />
+                            <span className="w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#e27826] text-white flex items-center justify-center text-[9px] sm:text-[10px] shadow-sm">
+                              <Check size={9} strokeWidth={3} />
                             </span>
                           )}
 
@@ -711,7 +711,7 @@ export default function BookingSimulator({
                             <button
                               type="button"
                               onClick={(e) => handleQuickToggleBlock(dayStr, e)}
-                              className={`p-1 rounded-md transition-colors ${
+                              className={`p-0.5 sm:p-1 rounded-md transition-colors ${
                                 isBlocked
                                   ? "bg-red-500/20 text-red-400 hover:bg-emerald-500/30 hover:text-emerald-300"
                                   : "opacity-0 group-hover:opacity-100 bg-zinc-800 text-zinc-400 hover:bg-red-500/30 hover:text-red-400"
@@ -722,47 +722,40 @@ export default function BookingSimulator({
                                   : "Clique para BLOQUEAR a agenda nesta data"
                               }
                             >
-                              {isBlocked ? <Lock size={11} /> : <Unlock size={11} />}
+                              {isBlocked ? <Lock size={10} /> : <Unlock size={10} />}
                             </button>
                           )}
                         </div>
 
                         {/* Price & Status Indicator */}
                         {!isPast && (
-                          <div className="flex flex-col items-start w-full">
+                          <div className="flex flex-col items-center justify-center w-full my-0.5 space-y-0.5 text-center">
+                            {/* Line 1: R$ */}
+                            <span className="text-[8px] sm:text-[9.5px] uppercase font-mono font-bold text-zinc-400 leading-none">
+                              R$
+                            </span>
+
+                            {/* Line 2: Price numeric value */}
                             <span
-                              className={`text-[9px] sm:text-[10px] font-mono leading-none mb-1 font-semibold ${
+                              className={`text-[10.5px] sm:text-[12.5px] font-extrabold font-mono leading-none tracking-tight ${
                                 isBlocked
-                                  ? "text-red-400/80 line-through"
+                                  ? "text-red-400/70 line-through"
                                   : isSelected
                                   ? "text-amber-200"
-                                  : "text-emerald-400"
+                                  : "text-zinc-100"
                               }`}
                             >
-                              {formatCurrency(datePrice)}
+                              {datePrice.toLocaleString("pt-BR")}
                             </span>
-                            <div className="w-full flex items-center justify-between">
-                              <span
-                                className={`w-2 h-2 rounded-full ${
-                                  isBlocked
-                                    ? "bg-red-500 animate-pulse"
-                                    : isSelected
-                                    ? "bg-[#e27826]"
-                                    : "bg-emerald-500"
-                                }`}
-                              />
+
+                            {/* Line 3: Status indicator (Bolinha verde if Livre, X vermelho if Bloqueado) */}
+                            <div className="flex items-center justify-center pt-1 min-h-[16px]">
                               {isBlocked ? (
-                                <span className="text-[8px] uppercase tracking-tighter text-red-400 font-bold">
-                                  Bloqueado
-                                </span>
+                                <X className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-red-500 stroke-[3] drop-shadow-[0_0_4px_rgba(239,68,68,0.6)]" />
                               ) : isSelected ? (
-                                <span className="text-[8px] uppercase tracking-tighter text-[#e27826] font-bold">
-                                  Selecionado
-                                </span>
+                                <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#e27826] shadow-[0_0_8px_rgba(226,120,38,0.8)] ring-2 ring-[#e27826]/40" />
                               ) : (
-                                <span className="text-[8px] uppercase tracking-tighter text-emerald-500 font-medium">
-                                  Livre
-                                </span>
+                                <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.8)]" />
                               )}
                             </div>
                           </div>
@@ -780,7 +773,7 @@ export default function BookingSimulator({
                       <span className="text-zinc-300 font-medium">Disponível</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <div className="w-3 h-3 rounded-full bg-red-500 shadow-sm shadow-red-500/50" />
+                      <X className="w-3.5 h-3.5 text-red-500 stroke-[3]" />
                       <span className="text-zinc-300 font-medium">Bloqueado / Reservado</span>
                     </div>
                     {!isAdmin && (

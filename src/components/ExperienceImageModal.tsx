@@ -204,11 +204,11 @@ export default function ExperienceImageModal({
                 Pré-visualização: <span className="text-[#e27826]">{currentExp.title}</span>
               </label>
             </div>
-            <div className="relative h-52 sm:h-60 rounded-xl overflow-hidden border border-zinc-700 bg-black group">
+            <div className="relative h-64 sm:h-72 rounded-xl overflow-hidden border border-zinc-700 bg-zinc-900 group">
               <img
                 src={previewImage || currentExp.image}
                 alt={currentExp.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20 flex items-end p-4">

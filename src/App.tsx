@@ -706,14 +706,15 @@ export default function App() {
                 className="bg-[#0e0e0e] border border-amber-950/10 rounded-2xl overflow-hidden shadow-xl group hover:border-[#e27826]/30 transition-all duration-300 flex flex-col sm:flex-row h-full relative"
               >
                 {/* Image side */}
-                <div className="w-full sm:w-2/5 h-56 sm:h-auto overflow-hidden relative group/img shrink-0">
+                <div className="w-full sm:w-2/5 h-72 sm:h-auto sm:min-h-full bg-zinc-900 overflow-hidden relative group/img shrink-0">
                   <img
                     src={exp.image}
                     alt={exp.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     referrerPolicy="no-referrer"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30 sm:bg-gradient-to-t sm:from-black/60 sm:to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/30 sm:bg-gradient-to-t sm:from-black/60 sm:to-transparent" />
+                  <div className="sm:hidden absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-[#0e0e0e] to-transparent pointer-events-none" />
                   
                   {/* Floating Change Image Button on Image - Admin Only */}
                   {isAdmin && (
