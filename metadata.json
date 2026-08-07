@@ -1,0 +1,8 @@
+{
+  "name": "Baruchy Chalés 2026 - 07/08/2026",
+  "description": "Página oficial do Baruchy Chalés. Cabanas e chalés de luxo exclusivos, cercados por natureza exuberante, lareira, hidromassagem e atendimento premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

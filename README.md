@@ -1,11 +1,44 @@
-<div align="center">
+# Baruchy Chalés - Aplicação Web & Servidor Express
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplicação oficial do **Baruchy Chalés** (Aquidauana - MS), desenvolvida com React, TypeScript, Tailwind CSS, Vite e Express.
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Como Rodar o Projeto Localmente
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### 1. Pré-requisitos
+- Node.js (versão 18 ou superior)
+- npm ou yarn
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 2. Instalação das Dependências
+```bash
+npm install
+```
 
-</div>
+### 3. Configuração de Variáveis de Ambiente
+Crie um arquivo `.env` na raiz do projeto baseado no `.env.example`:
+
+```env
+GEMINI_API_KEY="Sua_Chave_da_API_Gemini_Aqui"
+```
+
+### 4. Executando em Modo de Desenvolvimento
+```bash
+npm run dev
+```
+O servidor Express subirá em `http://localhost:3000` integrando o Vite como middleware.
+
+### 5. Compilação para Produção
+```bash
+npm run build
+```
+
+### 6. Executando a Versão de Produção
+```bash
+npm start
+```
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **Frontend:** React 19, TypeScript, Tailwind CSS, Lucide React, Motion
+- **Backend:** Express, Node.js, @google/genai (Gemini AI Concierge)
+- **Bundler / Compilador:** Vite & esbuild

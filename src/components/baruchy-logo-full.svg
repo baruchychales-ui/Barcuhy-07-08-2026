@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <g fill="#e27826">
+    <!-- Solid Ground Base -->
+    <rect x="40" y="215" width="440" height="16" rx="2" />
+
+    <!-- A-Frame Peak Roof Beams -->
+    <!-- Left Roof Beam -->
+    <path d="M 260 10 L 278 10 L 130 216 L 106 216 Z" />
+    <!-- Right Roof Beam -->
+    <path d="M 260 10 L 242 10 L 390 216 L 414 216 Z" />
+
+    <!-- Sweeping Fir Needle Branches - Left Side -->
+    <path d="M 230 58 C 190 48, 145 52, 125 82 C 158 86, 190 90, 212 100 Z" />
+    <path d="M 205 102 C 155 88, 100 98, 75 132 C 118 136, 160 140, 185 152 Z" />
+    <path d="M 178 155 C 115 135, 40 152, 5 202 C 65 205, 125 208, 156 216 Z" />
+
+    <!-- Sweeping Fir Needle Branches - Right Side -->
+    <path d="M 290 58 C 330 48, 375 52, 395 82 C 362 86, 330 90, 308 100 Z" />
+    <path d="M 315 102 C 365 88, 420 98, 445 132 C 402 136, 360 140, 335 152 Z" />
+    <path d="M 342 155 C 405 135, 480 152, 515 202 C 455 205, 395 208, 364 216 Z" />
+
+    <!-- Interior Facade Architecture -->
+    <!-- Transom Bar -->
+    <rect x="166" y="118" width="188" height="9" rx="1" />
+
+    <!-- 5 Vertical Mullion Lines (6 Glass Panes) -->
+    <rect x="182" y="126" width="6" height="90" rx="1" />
+    <rect x="213" y="126" width="6" height="90" rx="1" />
+    <rect x="257" y="126" width="6" height="90" rx="1" />
+    <rect x="301" y="126" width="6" height="90" rx="1" />
+    <rect x="332" y="126" width="6" height="90" rx="1" />
+
+    <!-- Square Door Handle Knob -->
+    <rect x="253" y="165" width="14" height="14" rx="2" />
+
+    <!-- BARUCHY Styled Vector Typography matching uploaded image -->
+    <g transform="translate(0, 255)">
+      <!-- B -->
+      <path
+        d="M 20 22 H 48 C 62 22, 64 48, 48 53 C 64 58, 63 95, 48 95 H 20 Z 
+           M 29 30 V 46 H 45 C 53 46, 53 30, 45 30 Z 
+           M 29 59 V 87 H 46 C 54 87, 54 59, 46 59 Z"
+        fill-rule="evenodd"
+      />
+
+      <!-- A -->
+      <path
+        d="M 91 22 L 115 95 H 105 L 99 75 H 82 L 76 95 H 66 Z 
+           M 84 67 H 97 L 91 44 Z"
+        fill-rule="evenodd"
+      />
+
+      <!-- R with sweeping underline wave under U -->
+      <path
+        d="M 130 22 H 158 C 174 22, 176 56, 158 56 H 139 V 95 H 130 Z 
+           M 139 30 V 48 H 156 C 165 48, 165 30, 156 30 Z"
+        fill-rule="evenodd"
+      />
+      <!-- R's graceful sweeping leg extending under U -->
+      <path
+        d="M 152 52 C 166 65, 182 82, 204 96 C 224 108, 250 108, 272 94 C 258 101, 238 102, 220 95 C 199 86, 181 68, 164 52 Z"
+      />
+
+      <!-- U -->
+      <path
+        d="M 218 22 H 227 V 70 C 227 82, 245 82, 245 70 V 22 H 254 V 70 C 254 92, 218 92, 218 70 Z"
+        fill-rule="evenodd"
+      />
+
+      <!-- C with top wave swoop -->
+      <path
+        d="M 314 36 C 308 26, 292 24, 282 36 C 270 50, 270 70, 282 82 C 294 94, 312 90, 316 78 L 325 80 C 319 97, 292 101, 276 87 C 260 72, 260 46, 276 31 C 292 16, 320 20, 323 36 Z"
+        fill-rule="evenodd"
+      />
+      <!-- C's top wave swoop -->
+      <path
+        d="M 292 26 C 310 12, 292 4, 296 2 C 268 0, 245 14, 235 24 C 248 16, 268 8, 290 8 C 304 8, 302 16, 286 24 Z"
+      />
+
+      <!-- H -->
+      <path
+        d="M 342 22 H 351 V 53 H 379 V 22 H 388 V 95 H 379 V 61 H 351 V 95 H 342 Z"
+        fill-rule="evenodd"
+      />
+
+      <!-- Y with top-right wave swoop -->
+      <path
+        d="M 405 22 L 420 56 V 95 H 429 V 56 L 444 22 H 434 L 424 46 L 414 22 Z"
+        fill-rule="evenodd"
+      />
+      <!-- Y's top right wave swoop -->
+      <path
+        d="M 438 26 C 460 12, 472 4, 444 2 C 418 1, 392 12, 382 22 C 396 14, 418 6, 438 6 C 454 6, 452 16, 432 24 Z"
+      />
+    </g>
+
+    <!-- CHALÉS Subtitle Typography -->
+    <text
+      x="260"
+      y="390"
+      font-family="'Inter', sans-serif"
+      font-size="28"
+      font-weight="600"
+      fill="#e27826"
+      text-anchor="middle"
+      letter-spacing="14"
+    >CHALÉS</text>
+  </g>
+</svg>
