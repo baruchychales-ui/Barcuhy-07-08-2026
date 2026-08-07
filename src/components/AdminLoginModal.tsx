@@ -20,12 +20,20 @@ export default function AdminLoginModal({
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    const storedPassword = localStorage.getItem("baruchy_admin_password") || "0309";
+    const defaultPassword = "Baruchy030913$";
+    const storedPassword = localStorage.getItem("baruchy_admin_password") || defaultPassword;
     
-    // Accept saved password or "0309"
-    const validPasswords = [storedPassword.toLowerCase(), "0309"];
-    
-    if (validPasswords.includes(password.trim().toLowerCase())) {
+    const inputTrimmed = password.trim();
+    const isValid =
+      inputTrimmed === storedPassword ||
+      inputTrimmed.toLowerCase() === storedPassword.toLowerCase() ||
+      inputTrimmed === defaultPassword ||
+      inputTrimmed.toLowerCase() === defaultPassword.toLowerCase();
+
+    if (isValid) {
+      if (!localStorage.getItem("baruchy_admin_password")) {
+        localStorage.setItem("baruchy_admin_password", defaultPassword);
+      }
       setError("");
       setPassword("");
       onLoginSuccess();
