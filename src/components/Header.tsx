@@ -77,11 +77,11 @@ export default function Header({
               id="brand-logo-trigger"
             >
               {customLogoSrc ? (
-                <div className="h-[62px] w-[62px] rounded-full bg-black/90 border border-[#e27826]/40 p-2 flex items-center justify-center relative group shadow-2xl shrink-0 mr-3">
+                <div className="h-12 flex items-center justify-center relative group">
                   <img
                     src={customLogoSrc}
                     alt="Baruchy Chalés Logo"
-                    className="w-[90%] h-[90%] max-w-full max-h-full object-contain filter drop-shadow-md group-hover:scale-105 transition-transform"
+                    className="h-full max-w-[220px] object-contain filter drop-shadow-md group-hover:scale-105 transition-transform"
                   />
                 </div>
               ) : (
@@ -89,7 +89,7 @@ export default function Header({
                   <Logo
                     size="md"
                     showText={false}
-                    withCircle={true}
+                    withCircle={false}
                     customLogoSrc={customLogoSrc}
                     className="mr-3 group-hover:scale-105 transition-transform"
                   />

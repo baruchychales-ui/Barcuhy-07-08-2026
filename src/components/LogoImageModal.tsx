@@ -178,13 +178,11 @@ export default function LogoImageModal({
               Pré-visualização do Logo
             </label>
             <div className="relative aspect-video w-full rounded-xl bg-black border border-neutral-800 flex items-center justify-center p-6 overflow-hidden group">
-              <div className="w-[132px] h-[132px] rounded-full bg-black/90 border border-[#e27826]/50 p-2.5 flex items-center justify-center shadow-2xl overflow-hidden shrink-0">
-                <img
-                  src={previewImage}
-                  alt="Logo Preview"
-                  className="w-[90%] h-[90%] max-w-full max-h-full object-contain filter drop-shadow-xl transform scale-90"
-                />
-              </div>
+              <img
+                src={previewImage}
+                alt="Logo Preview"
+                className="max-h-full max-w-full object-contain filter drop-shadow-xl"
+              />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
                 <button
                   onClick={() => fileInputRef.current?.click()}

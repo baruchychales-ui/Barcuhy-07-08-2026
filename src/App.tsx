@@ -611,12 +611,23 @@ export default function App() {
                 <div className="absolute inset-0 border border-[#e27826]/20 rounded-3xl m-3 pointer-events-none group-hover:scale-[1.02] transition-transform duration-500" />
                 
                 {/* Perfect Circle Logo Wrapper */}
-                <div className="w-44 h-44 sm:w-48 sm:h-48 rounded-full aspect-square border-2 border-[#e27826]/40 bg-black shadow-[0_0_30px_rgba(226,120,38,0.2)] flex items-center justify-center p-4 mb-6 relative overflow-hidden shrink-0 group-hover:border-[#e27826] transition-all">
+                <div
+                  className="w-44 h-44 sm:w-48 sm:h-48 rounded-full aspect-square border-2 border-[#e27826]/40 bg-black shadow-[0_0_30px_rgba(226,120,38,0.2)] flex items-center justify-center p-3 sm:p-4 mb-6 relative overflow-hidden shrink-0 group-hover:border-[#e27826] transition-all"
+                  style={{
+                    clipPath: "circle(50% at 50% 50%)",
+                    WebkitClipPath: "circle(50% at 50% 50%)",
+                  }}
+                >
                   {customLogoImage ? (
                     <img
                       src={customLogoImage}
                       alt="Baruchy Chalés Logo"
-                      className="w-full h-full object-contain filter drop-shadow-md"
+                      className="w-full h-full object-contain filter drop-shadow-md rounded-full"
+                      style={{
+                        clipPath: "circle(50% at 50% 50%)",
+                        WebkitClipPath: "circle(50% at 50% 50%)",
+                      }}
+                      referrerPolicy="no-referrer"
                     />
                   ) : (
                     <Logo
